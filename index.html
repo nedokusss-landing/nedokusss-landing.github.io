@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сергей Недокус — недвижимость с инвестиционным подходом</title>
+<meta name="description" content="Сергей Недокус, инвестиционный брокер и риэлтор с юридической практикой. Услуги и истории из практики.">
+<style>
+:root{--pine:#172a23;--cream:#f2ebdd;--stone:#c1ae95;--light-stone:#d6c6b0;--wood:#795039;--gold:#b79a63;--ink:#252925;--line:#b8a58d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--light-stone);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
+h2,.brand,.metric{font-family:Georgia,serif;font-weight:400;line-height:1.07}
+h2{font-size:clamp(2rem,4vw,3rem);margin:0 0 1.4rem;letter-spacing:-.025em}
+p{margin:0 0 1rem}
+a{color:inherit;text-underline-offset:.25em}
+a:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+img{display:block;width:100%;height:auto}
+.wrap{width:min(100% - 3rem,70rem);margin-inline:auto}
+.dark{background:var(--pine);color:var(--cream)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1rem;border-bottom:1px solid #b79a6370}
+.brand{display:inline-flex;align-items:center;gap:.55rem;font-size:1.25rem}
+.brand img{width:2.1rem;height:2.1rem;object-fit:contain;flex:none}
+nav{display:flex;gap:clamp(.65rem,2.4vw,2rem);flex-wrap:wrap;font-size:.9rem}
+nav a,.social a{text-decoration:none}
+nav a:hover,.social a:hover{text-decoration:underline}
+.hero-photo{position:relative;isolation:isolate}
+.hero-photo img{width:100%;height:auto}
+.hero-photo::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 52% 56% at 100% 20%,rgba(17,30,25,.95) 24%,rgba(17,30,25,.8) 52%,transparent 100%)}
+.hero-copy{position:absolute;z-index:1;top:7%;left:62%;right:4%;color:var(--cream)}
+.hero-copy h1,.hero-copy .name{font-family:Georgia,serif;font-weight:400;line-height:1.08}
+.hero-copy h1{font-size:clamp(1rem,3.8vw,4.1rem);margin:0 0 .65em;letter-spacing:-.025em}
+.hero-copy .name{font-size:clamp(.83rem,2.4vw,2.4rem);margin:0 0 .4em}
+.hero-copy .role{font-size:clamp(.75rem,1.42vw,1.25rem);line-height:1.35;margin:0}
+.hero-social{position:absolute;z-index:1;left:clamp(.75rem,3vw,2.5rem);bottom:clamp(.75rem,3vw,2.5rem);display:grid;gap:.45rem}
+.hero-social a{display:grid;place-items:center;width:clamp(2.75rem,4vw,3.5rem);aspect-ratio:1;border:1px solid var(--gold);border-radius:50%;background:var(--pine);color:var(--cream)}
+.hero-social a:hover{background:var(--cream);color:var(--pine)}
+.hero-social a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.hero-social svg{width:63%;height:63%}
+.hero-social-wordmark{font-size:clamp(.85rem,1.15vw,1.05rem);font-weight:750;line-height:1}
+.section{padding-block:3.25rem}
+.about-section{background:var(--light-stone)}
+.about{display:grid;justify-items:center;gap:clamp(1.5rem,3vw,2.5rem)}
+.about img{width:min(100%,27rem);aspect-ratio:1/1;object-fit:cover;object-position:center 48%}
+.about > div{width:min(100%,44rem)}
+.about p:last-child{margin-bottom:0}
+.services,.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;align-items:start}
+.service{border-top:1px solid var(--line);padding-top:1rem}
+h3{font-size:1.12rem;line-height:1.3;margin:0 0 .6rem}
+.steps{padding-left:1.4rem;margin-bottom:0}
+.steps li{padding:.37rem 0 .37rem .3rem}
+details{border:1px solid #b79a6370;padding:1.15rem;min-width:0}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary span{display:block}
+.case-title{font-weight:600;line-height:1.35}
+.metric{font-size:clamp(1.45rem,3vw,2.1rem);color:#e0c58f;margin:.6rem 0 .45rem}
+.case-label{font-size:.92rem}
+.action{margin-top:.8rem;color:#e0c58f;text-decoration:underline;text-underline-offset:.25em}
+details:not([open]) .close,details[open] .open{display:none}
+.case-body{border-top:1px solid #b79a6370;margin-top:1rem;padding-top:1rem}
+.case-body p:last-child{margin-bottom:0}
+.case-body ol{padding-left:1.25rem}
+.social a{display:flex;align-items:center;justify-content:space-between;gap:.65rem;min-height:3.75rem;border-top:1px solid var(--line);padding:.6rem 0}
+.social span:last-child{color:var(--wood)}
+.social-instagram{position:relative}
+.social-instagram a{align-items:flex-start;padding-bottom:1.55rem}
+.social-note{position:absolute;inset:auto 0 .3rem;margin:0;font-size:.625rem;line-height:1.2}
+footer{display:flex;justify-content:center;padding:1rem}
+@media(max-width:720px){
+.services,.cases{grid-template-columns:1fr}
+.section{padding-block:2.4rem}
+}
+@media(max-width:390px){.wrap{width:calc(100% - 2rem)}.top{align-items:flex-start;flex-direction:column;gap:.5rem}.social a{font-size:.875rem;min-height:4rem}}
+</style>
+</head>
+<body>
+<header class="dark">
+<div class="top wrap">
+<span class="brand"><img src="logo.png" width="34" height="34" alt="">Сергей Недокус</span>
+<nav aria-label="Разделы сайта"><a href="#about">Обо мне</a><a href="#services">Услуги</a><a href="#cases">Практика</a></nav>
+</div>
+<div class="hero-photo">
+<img src="hero.jpg" width="880" height="1100" alt="Сергей Недокус в тёмно-зелёном пиджаке">
+<div class="hero-copy">
+<h1>Недвижимость с инвестиционным подходом</h1>
+<p class="name">Сергей Недокус</p>
+<p class="role">Инвестор, инвестиционный брокер — аналитик, риелтор с юридической практикой</p>
+</div>
+<nav class="hero-social" aria-label="Соцсети и мессенджеры">
+<a href="https://www.instagram.com/nedokusss/" aria-label="Instagram" aria-describedby="instagram-note">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+</a>
+<a href="https://vk.ru/nedokusss_invest" aria-label="ВКонтакте">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.8 18C6.5 18 2.9 13.7 2.7 6.5h3.1c.1 5.3 2.5 7.6 4.4 8.1V6.5h2.9v4.6c1.9-.2 3.8-2.3 4.5-4.6h2.9c-.5 2.9-2.6 5-4 5.8 1.4.7 3.8 2.6 4.7 5.7H18c-.7-2.2-2.5-3.9-4.9-4.1V18z"/></svg>
+</a>
+<a href="https://max.ru/u/f9LHodD0cOKuNuPBiT2NfwawDc6DNymWAd5YA0eICQocKJW9zbO-kosNR_k" aria-label="MAX">
+<span class="hero-social-wordmark">MAX</span>
+</a>
+<a href="https://t.me/nedokusss" aria-label="Telegram">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 4 3.1 10.9c-1.2.5-1.2 1.1-.2 1.4l4.6 1.5 10.6-6.7c.5-.3.9-.1.5.2L10 15l-.3 4.5c.5 0 .7-.2.9-.4l2.2-2.1 4.6 3.4c.9.5 1.5.3 1.7-.8l3-14.2c.3-1.2-.5-1.8-1.1-1.4Z"/></svg>
+</a>
+</nav>
+</div>
+</header>
+<main>
+<section class="about-section section" id="about"><div class="about wrap">
+<img src="about.jpg" loading="lazy" alt="Сергей Недокус за столом с планом квартиры">
+<div>
+<h2>Обо мне</h2>
+<p>Помогаю вам принять решение о недвижимости до того, как вы вложите деньги. Вы сможете сравнить объекты под свой бюджет, понять, сколько потребует покупка, на какой доход можно рассчитывать и какие риски стоит учесть до сделки.</p>
+<p>Я работаю с недвижимостью с 2011 года, более пяти лет занимаюсь доходными объектами и разбираюсь более чем в 30 инвестиционных стратегиях. Опыт инвестора, брокера и риелтора с юридической практикой помогает мне оценить для вас и цифры, и документы. При необходимости помогу выбрать, как сдавать объект и кто будет им управлять.</p>
+</div>
+</div></section>
+<section class="section wrap" id="services">
+<h2>Чем могу помочь</h2>
+<div class="services">
+<div class="service"><h3>Инвестиции</h3><p>Получите подборку объектов под вашу цель и бюджет. По каждому варианту увидите, сколько нужно вложить, какие расходы предстоят, на какой доход можно рассчитывать и как можно выйти из инвестиции.</p></div>
+<div class="service"><h3>Покупка и продажа</h3><p>При покупке помогу сузить поиск до подходящих объектов, при продаже — подготовить объект к сделке. Заранее разберём документы и условия, чтобы вы понимали, что подписываете и где могут возникнуть сложности.</p></div>
+<div class="service"><h3>Оформление собственности</h3><p>Вы узнаете, какие документы нужны, какие способы оформления доступны и каких затрат ждать. Помогу выбрать подходящий путь и сопровожу оформление до регистрации права.</p></div>
+</div>
+</section>
+<section class="section wrap">
+<h2>Как проходит работа</h2>
+<ol class="steps">
+<li>Обсуждаем цели, бюджет и сроки.</li>
+<li>Подбираю объекты и сравниваю расходы, финансирование и возможную доходность.</li>
+<li>Проверяю документы и условия сделки.</li>
+<li>Сопровождаю сделку.</li>
+<li>При необходимости помогаю организовать управление объектом.</li>
+</ol>
+</section>
+<section class="dark section" id="cases"><div class="wrap">
+<h2>Истории из практики</h2>
+<div class="cases">
+<details>
+<summary><span class="case-title">Студия в Петербурге</span><span class="metric">+52%</span><span class="case-label">Рост стоимости за полгода</span><span class="action open">Подробнее</span><span class="action close">Свернуть</span></summary>
+<div class="case-body">
+<p><strong>Сколько сэкономили на покупке.</strong> Клиентка заплатила 4 100 000 ₽, на 1 100 000 ₽ меньше цены застройщика. Студию с ремонтом купили через партнёра по уступке права требования.</p>
+<p><strong>Насколько выросла стоимость.</strong> Через полгода, к выдаче ключей, студия стоила 6 230 000 ₽. Это на 2 130 000 ₽, или примерно на 52%, больше цены покупки. Клиентка сохранила квартиру и не продавала её.</p>
+<p><strong>Что принесла аренда.</strong> На момент обсуждения — около 12% годовых. База расчёта и учёт расходов отдельно не уточнялись. Клиентка решила продолжить сдавать квартиру с расчётом на дальнейший рост её стоимости.</p>
+</div>
+</details>
+<details>
+<summary><span class="case-title">Студия на Кавминводах без первого взноса</span><span class="metric">Около 27% годовых</span><span class="case-label">Прогноз на собственные вложения клиентки</span><span class="action open">Подробнее</span><span class="action close">Свернуть</span></summary>
+<div class="case-body">
+<p><strong>Что получила клиентка.</strong> Студию с ремонтом в подарок, без первоначального взноса, по семейной ипотеке под 3,5% годовых. При ограниченном бюджете клиентка смогла оплатить разработку инвестиционного решения. Объект выбрали на старте продаж с учётом вида из квартиры, расположения и спроса на аренду. Сдача дома была запланирована через два года после покупки.</p>
+<p><strong>На какой доход рассчитывали.</strong> Около 27% годовых на собственные вложения клиентки по прогнозу смешанной стратегии при пессимистическом сценарии. В расчёт включили все расходы, в том числе налоги, ипотечные платежи, содержание и управление квартирой.</p>
+<p>Заранее проработали три сценария.</p>
+<ol><li>Продать после получения ключей и направить средства в следующий актив.</li><li>Сдавать в долгосрочную аренду с учётом выбранной аудитории.</li><li>Передать объект управляющей компании для сдачи в аренду.</li></ol>
+</div>
+</details>
+<details>
+<summary><span class="case-title">Участок в СНТ «Надежда»</span><span class="metric">Около 600 000 ₽</span><span class="case-label">Экономия с учётом расходов</span><span class="action open">Подробнее</span><span class="action close">Свернуть</span></summary>
+<div class="case-body">
+<p><strong>Сколько сэкономили.</strong> Около 600 000 ₽ по сравнению с выкупом участка по кадастровой стоимости. В этой сумме уже учтены расходы на сопровождение и кадастровые работы.</p>
+<p><strong>Что получил клиент.</strong> Право собственности на свой участок, зарегистрированное в ЕГРН. Оформление через суд позволило избежать процедуры выкупа с публикацией и связанных с ней рисков.</p>
+<p>Вопрос возник во время наследственного дела после смерти мамы клиента. Оформляли его собственный участок рядом с материнским. Из документов выяснилось, что земли перешли муниципалитету после отказа СНТ. За полгода я собрал документы и аргументы для суда. Суд признал право собственности, после чего мы зарегистрировали его в ЕГРН.</p>
+</div>
+</details>
+</div></div></section>
+<section class="social section wrap">
+<h2>Продолжим знакомство</h2>
+<a href="https://max.ru/u/f9LHodD0cOKuNuPBiT2NfwawDc6DNymWAd5YA0eICQocKJW9zbO-kosNR_k"><span>Задать вопрос</span><span>MAX</span></a>
+<div class="social-instagram">
+<a href="https://www.instagram.com/nedokusss/"><span>Разобраться в инвестициях</span><span>Instagram</span></a>
+<p class="social-note" id="instagram-note">Instagram принадлежит компании Meta, деятельность которой запрещена на территории РФ.</p>
+</div>
+<a href="https://t.me/nedokusss"><span>Посмотреть предложения</span><span>Telegram</span></a>
+<a href="https://vk.ru/nedokusss_invest"><span>Познакомиться со мной</span><span>ВКонтакте</span></a>
+</section>
+</main>
+<footer class="dark">
+<span class="brand"><img src="logo.png" width="34" height="34" alt="">Сергей Недокус</span>
+</footer>
+</body>
+</html>
